@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>自我介紹 — 廖唯廷</title>
+  <meta name="description" content="廖唯廷的簡短自我介紹" />
+  <style>
+    :root{
+      --bg:#f5f7fb; --card:#fff; --text:#0b1220; --muted:#6b7280; --accent:#2563eb;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Noto Sans TC",Arial;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+    .wrap{max-width:880px;margin:36px auto;padding:20px}
+    .card{background:var(--card);border-radius:12px;padding:20px;box-shadow:0 8px 24px rgba(2,6,23,0.06)}
+    header{display:flex;gap:16px;align-items:center}
+    .avatar{
+      width:96px;height:96px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7c3aed);
+      color:white;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:700;
+    }
+    h1{margin:0;font-size:20px}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:1fr 280px;gap:18px;margin-top:18px}
+    .section{margin-bottom:12px}
+    .section h3{margin:0 0 8px 0;font-size:14px;color:var(--muted)}
+    ul{margin:0;padding-left:18px}
+    .tag{display:inline-block;padding:6px 8px;border-radius:999px;border:1px solid rgba(2,6,23,0.04);margin:0 6px 8px 0;font-size:13px}
+    .contact div{margin-bottom:6px}
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+    @media (max-width:820px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <header>
+        <div class="avatar" aria-hidden="true">廖</div>
+        <div>
+          <h1>廖唯廷</h1>
+          <p class="lead">網站應用程式設計</p>
+        </div>
+      </header>
+
+      <div class="grid">
+        <main>
+          <section class="section">
+            <h3>學校</h3>
+            <p>台北商業大學</p>
+          </section>
+
+          <section class="section">
+            <h3>科系</h3>
+            <p>五專資管科</p>
+          </section>
+
+
+          <section class="section">
+            <h3>學號</h3>
+            <p>11256046</p>
+          </section>
+
+          <section class="section">
+            <h3>姓名</h3>
+            <p>廖唯廷</p>
+          </section>
+        </main>
+
+        <aside class="card" style="padding:14px;">
+          <div class="section">
+            <h3>聯絡方式</h3>
+            <div class="contact">
+              <div><strong>Email:</strong>11256046@ntub.edu.tw</div>
+              <div><strong>電話:</strong> +886 912 139 256</div>
+              <div><strong>位置:</strong> 台灣</div>
+            </div>
+          </div>
+
+          <div class="section">
+            <h3>語言</h3>
+            <div class="muted">中文（母語）、英文（流利）</div>
+          </div>
+
+          <div class="section">
+            <h3>興趣</h3>
+            <div class="muted">閱讀 / 旅行 / 技術探索</div>
+          </div>
+        </aside>
+      </div>
+  </div>
+</body>
+</html>

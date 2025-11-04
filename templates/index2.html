@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>學生資料</title>
+  <style>
+    :root{--bg:#f7fafc;--card:#fff;--text:#0b1220;--muted:#6b7280;--accent:#2563eb}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui, -apple-system, "Noto Sans TC", Arial;background:var(--bg);color:var(--text);display:flex;align-items:center;justify-content:center;height:100vh}
+    .card{background:var(--card);padding:22px;border-radius:10px;box-shadow:0 8px 24px rgba(2,6,23,0.06);min-width:320px}
+    .row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #f0f2f6}
+    .row:last-child{border-bottom:0}
+    .label{color:var(--muted)}
+    .value{font-weight:600}
+    h1{margin:0 0 12px 0;font-size:18px}
+    @media (max-width:420px){.card{width:90vw}}
+  </style>
+</head>
+<body>
+  <div class="card" role="contentinfo" aria-label="學生資料">
+    <h1>學生資料</h1>
+
+    <div class="row">
+      <div class="label">學校</div>
+      <div class="value" id="school">台北商業大學</div>
+    </div>
+
+    <div class="row">
+      <div class="label">科系</div>
+      <div class="value" id="school">五專資管科</div>
+    </div>
+
+    <div class="row">
+      <div class="label">姓名</div>
+      <div class="value" id="name">廖唯廷</div>
+    </div>
+
+    <div class="row">
+      <div class="label">學號</div>
+      <div class="value" id="seat">11256046</div>
+    </div>
+  </div>
+</body>
+</html>
